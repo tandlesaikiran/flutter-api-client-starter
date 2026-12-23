@@ -1,0 +1,11 @@
+name: flutter_api_client_starter
+description: Clean Flutter / Dart REST API client starter with typed responses and error mapping.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
